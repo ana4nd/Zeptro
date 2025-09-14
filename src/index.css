@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    font-family: "Outfit", sans-serif;
+}
+
+@import "tailwindcss";
+
+/* input colors */
+
+input{
+    background-color: #fff;
+    accent-color: red;
+    border: 1px solid #ccc;
+    color: #333;
+}
